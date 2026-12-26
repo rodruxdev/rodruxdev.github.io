@@ -18,7 +18,7 @@
 }
 
 .about__text {
-  width: 85%;
+  width: 90%;
   line-height: 2.1rem;
 }
 
@@ -37,7 +37,7 @@
     height: 285px;
   }
   .about__text {
-    line-height: 2.8rem;
+    line-height: 2.6rem;
   }
   .about__text-container {
     border-radius: 40px 30px 50px 20px;
@@ -65,5 +65,12 @@
   .about__decoration {
     border-radius: 0px 40px 30px 50px;
     border-right-width: 5px;
+  }
+}
+
+@media (min-width: 1000px) and (max-width: 1200px) {
+  .about__text {
+    font-size: 2.2rem;
+    line-height: 3.2rem;
   }
 }

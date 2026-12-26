@@ -39,15 +39,15 @@ export default function Skills() {
         </ul>
         <ul id="skills-list-2" className={`${styles.skills__list} ${classes[1]}`} aria-hidden={index !== 1}>
           <SkillsItem>I look for new points of view and an inclusive work space through effective communication and active listening.</SkillsItem>
-          <SkillsItem>I give feedback with honesty and kindness, looking the best way to reach team objectives.</SkillsItem>
-          <SkillsItem>I am relentlessly curious in many topics and that makes me look creative and innovative solutions to problems.</SkillsItem>
+          <SkillsItem>I give feedback with honesty and kindness, looking for the best way to reach team objectives.</SkillsItem>
+          <SkillsItem>I am relentlessly curious about many topics, and that helps me find creative and innovative solutions to problems.</SkillsItem>
           <SkillsItem>I am a very organized person and try to reach my objectives fast and effectively.</SkillsItem>
-          <SkillsItem>I am in C1 level of English proficiency and I am a Spanish native speaker.</SkillsItem>
+          <SkillsItem>I speak Spanish (native), English (C1), and Portuguese (B2).</SkillsItem>
         </ul>
         <ul id="skills-list-3" className={`${styles.skills__list} ${classes[2]}`} aria-hidden={index !== 2}>
-          <SkillsItem>Don't be afraid to create, jump and you'll figure it out in the fell.</SkillsItem>
+          <SkillsItem>Don't be afraid to create: jump, and you'll figure it out on the way down.</SkillsItem>
           <SkillsItem>Never stop learning and share what you learn.</SkillsItem>
-          <SkillsItem>We must take action to revert the climate change, we owe it to nature.</SkillsItem>
+          <SkillsItem>We must take action to reverse climate change, we owe it to nature.</SkillsItem>
           <SkillsItem>It's forbidden to exclude, life is diverse and there's the key to grow.</SkillsItem>
           <SkillsItem>Accept what you can't control and spend time and effort in what you can.</SkillsItem>
           <SkillsItem>Look after those who you love and care about, people and experience are what life's about.</SkillsItem>

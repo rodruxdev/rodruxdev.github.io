@@ -117,22 +117,29 @@
 }
 
 @media (min-width: 1201px) {
+  /* The box is centered and 850px wide, so 425px from the center is its edge. */
   .experience__decoration {
-    left: 5%;
-    border-radius: 30px 24px 38px 26px;
+    width: 90px;
+    height: 45%;
+    left: calc(50% - 425px - 60px);
+    border-radius: 15px 12px 19px 13px;
   }
 
   .experience__entry:nth-child(even) .experience__decoration {
+    width: 90px;
+    height: 41%;
     left: auto;
-    right: 5%;
-    border-radius: 42px 28px 32px 22px;
+    right: calc(50% - 425px - 60px);
+    border-radius: 21px 14px 16px 11px;
   }
 
   .experience__entry:nth-child(3) .experience__decoration {
-    border-radius: 26px 40px 18px 34px;
+    height: 49%;
+    border-radius: 13px 20px 9px 17px;
   }
 
   .experience__entry:nth-child(4) .experience__decoration {
-    border-radius: 20px 36px 28px 44px;
+    height: 44%;
+    border-radius: 10px 18px 14px 22px;
   }
 }

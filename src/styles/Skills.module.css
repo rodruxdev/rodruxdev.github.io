@@ -67,6 +67,7 @@
   .skills__list {
     margin-top: 20px;
     padding-left: 30px;
+    gap: 2.4vw;
   }
   .skills__list li::marker {
     font-size: 1.8rem;
